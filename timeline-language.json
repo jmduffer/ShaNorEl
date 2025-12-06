@@ -1,6 +1,24 @@
 {
+  "loading": "Loading...",
+  "date": "Date",
+  "title": "Title",
   "era": {
     "BCE": "S.E.",
     "CE": "A.B."
-  }
+  },
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "backToStart": "Back to start",
+  "toggleFullscreen": "Toggle fullscreen",
+  "credits": "Credits",
+  "caption": "Caption",
+  "by": "by",
+  "loadingError": "There was a problem loading the timeline. Please try again later.",
+  "mediaError": "Media failed to load.",
+  "next": "Next",
+  "prev": "Previous",
+  "more": "More",
+  "toggleNav": "Toggle navigation",
+  "collapse": "Collapse",
+  "expand": "Expand"
 }
